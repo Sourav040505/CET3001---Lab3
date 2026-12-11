@@ -1,0 +1,7 @@
+Scenario,Model,At risk caught,At risk missed,Pass wrongly flagged,Pass correct,At-risk recall,At-risk precision
+A,Logistic Regression,25,5,3,46,0.833,0.893
+A,Decision Tree,24,6,4,45,0.8,0.857
+A,Random Forest,25,5,2,47,0.833,0.926
+B,Logistic Regression,17,13,8,41,0.567,0.68
+B,Decision Tree,10,20,4,45,0.333,0.714
+B,Random Forest,14,16,7,42,0.467,0.667
